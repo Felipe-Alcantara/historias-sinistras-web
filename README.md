@@ -253,7 +253,7 @@ o verso, solução que não fechava, erro factual, título ou aviso que entregav
 premissas repetidas. Em 02/10/2026 toda carta passou a ter `origem.referencia`: as escritas por
 IA apontam o commit em que nasceram, e as que retomam um enigma, lenda ou caso conhecido nomeiam
 a fonte. Nenhuma carta se declara em domínio público: uma premissa que circula há décadas não prova isso. Uma referência preenchida não prova que o texto seja inédito, e as de Casos reais foram
-conferidas carta a carta em 02/10/2026 (principalmente contra a Wikipedia). Os detalhes e as pendências estão em
+conferidas carta a carta em 02/10/2026 (principalmente contra a Wikipedia). Em 28/12/2026 as fontes citadas nas cartas de IA foram conferidas na web, e dez cartas com premissa já conhecida passaram a nomeá-la. Os detalhes e as pendências estão em
 [AUDITORIA.md](AUDITORIA.md).
 
 Se você é detentor de direitos sobre algum conteúdo do baralho e quer que ele saia, abra uma

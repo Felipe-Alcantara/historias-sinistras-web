@@ -15,6 +15,10 @@ Escopo: baralho versionado em `src/dados/`, fluxo de partida e documentação p�
 >
 > **Casos reais em 02/10/2026:** 96 cartas conferidas contra fonte; 40 corrigidas, 4 trocadas por
 > casos com fonte. Em 08/10/2026 as 4 que faltavam foram conferidas e corrigidas. Seção "Checagem factual de Casos reais", antes do apêndice.
+>
+> **Fontes e ineditismo em 28/12/2026:** as fontes citadas nas cartas de IA foram conferidas na web;
+> 10 cartas `ia` tinham premissa conhecida e viraram `internet`. Seção "Fontes e ineditismo das cartas
+> escritas por IA", antes do apêndice.
 
 ## Resultado executivo
 
@@ -532,6 +536,131 @@ de chumbo" em português. As quatro foram corrigidas com `scripts/aplicar_revisa
   "(1977-1994)".
 
 Com isso, as 100 cartas de Casos reais foram conferidas contra fonte aberta.
+
+## Fontes e ineditismo das cartas escritas por IA — 28/12/2026
+
+Escopo: o que as seções de 02/10/2026 deixaram como "não validado" — conferir na web as fontes que
+tinham sido só reconhecidas na leitura e procurar premissas conhecidas entre as cartas `ia`. Eram
+345 cartas `ia` (Cômicas 96, Pesadas 98, Creepypasta 93, Da internet 58) e 13 cartas `internet` de
+Cômicas, Pesadas e Creepypasta. Só o campo `origem` mudou; textos, fatos-chave e ids ficaram como
+estavam.
+
+### Método
+
+1. Leitura das 358 cartas (frente e verso).
+2. Comparação com listas públicas de enigmas de situação, com solução: Jed Hartman (cerca de 130
+   enigmas mais variantes), uma coletânea alemã de 94 enigmas no estilo *Black Stories*, a
+   Puzzlewocky (22) e a AhaSlides (30). Do Spielwiki alemão foram lidos os 315 títulos, mas só 52
+   páginas completas: o site parou de responder.
+3. Busca individual na web para as 13 cartas `internet`, as 3 que já diziam "lembra" e 61 cartas
+   `ia` cuja premissa parecia ter origem conhecida ou fazia uma afirmação verificável.
+4. Abertura da página da fonte antes de citá-la, salvo onde a tabela avisa.
+
+### Resultado
+
+- **Nenhuma cópia de texto encontrada** nas listas e páginas consultadas.
+- **As 16 fontes já citadas existem.** Cinco eram genéricas ("lenda urbana clássica", "truque
+  clássico", "hipótese clássica") e passaram a ter nome.
+- **10 cartas `ia` repetiam premissa conhecida** e viraram `internet`, pela regra de 02/10/2026.
+- **22 cartas continuam `ia`, agora com "lembra ..."**: há semelhança com obra, conceito ou caso, mas
+  a carta é outra.
+- **29 cartas `ia` foram buscadas uma a uma e nada igual apareceu.** Isso é "não encontrado", não
+  "inédito".
+- **As outras 281 cartas `ia` só passaram pela leitura e pelas listas** (passos 1 e 2): o ineditismo
+  delas segue não confirmado.
+
+Origem depois da mudança: Cômicas `ia=94, internet=6`; Pesadas `ia=96, internet=4`; Creepypasta
+`ia=88, internet=12`; Da internet `ia=57, internet=43`.
+
+### Premissas conhecidas — de `ia` para `internet`
+
+| Carta | Fonte | Onde conferir |
+| --- | --- | --- |
+| `com-086` | academia com milhares de matriculados e lugar para 300: Planet Fitness, reportagem da NPR (2014) | [WPSU/NPR](https://radio.wpsu.org/2014-12-30/why-we-sign-up-for-gym-memberships-but-never-go-to-the-gym) |
+| `com-097` | cão que ia à missa depois da morte da dona, San Donaci, Itália (2013) | [Oddity Central](https://www.odditycentral.com/news/dog-attends-daily-mass-at-church-where-dead-owner-used-to-go.html) |
+| `pes-014` | número de uma avó falecida passado a outro cliente, South Shields, Reino Unido (2014) | [CIO](https://www.cio.com/article/250702/english-family-gets-texts-from-beyond-the-grave.html) |
+| `pes-060` | assinaturas idênticas como prova de decalque: testamento Howland (1868) | [Wikipedia](https://en.wikipedia.org/wiki/Howland_will_forgery_trial) |
+| `cre-009` | lenda japonesa da estação Kisaragi (2004) | [Wikipedia](https://en.wikipedia.org/wiki/Kisaragi_Station) |
+| `cre-027` | moradores que mandavam alertas falsos ao Waze para desviar o trânsito | [Reason](https://reason.com/?p=359693) |
+| `cre-030` | quem corria por trás da câmera panorâmica e saía duas vezes na foto | [Arquivo de Vancouver](https://vancouverarchives.ca/?p=2782) |
+| `cre-043` | escadas no meio da floresta, série publicada no Reddit (2015) | [Urban Legends, Mystery and Myth](https://www.urbanlegendsmysteryandmyth.com/2025/10/dont-climb-them-terrifying-truth-behind.html) |
+| `cre-095` | "Ever Dream This Man?", de Andrea Natella (2008) | [Wikipedia](https://en.wikipedia.org/wiki/This_Man) |
+| `int-047` | "The Mysterious Rope", nº 49 de *The Canterbury Puzzles*, de Henry Dudeney (1907) | [Project Gutenberg](https://www.gutenberg.org/files/27635/27635-h/27635-h.htm) |
+
+A `int-047` corrige a seção "Direitos da coleção Da internet", que a listava entre as 58 premissas
+não encontradas: são 43 clássicos com link e 57 cartas `ia`.
+
+### Semelhanças anotadas — continuam `ia`, com "lembra ..."
+
+| Carta | O que lembra | Onde conferir |
+| --- | --- | --- |
+| `com-023` | o obituário publicado por engano com Alfred Nobel vivo (1888) | [Smithsonian](https://www.smithsonianmag.com/smart-news/blame-sloppy-journalism-for-the-nobel-prizes-1172688/) |
+| `com-028` | o conto chinês do vaso vazio: só quem não trapaceou entrega nada | [Wikiversity](https://en.wikiversity.org/wiki/Stories_for_Language_Learners/Intermediate-Advanced_English/The_Empty_Pot) |
+| `com-034` | o golpe do arredondamento de centavos | [Snopes](https://www.snopes.com/fact-check/the-salami-technique/) |
+| `com-044` | *Bagley v. Bagley*: processar a si mesmo para acionar o seguro | [Lowering the Bar](https://www.loweringthebar.net/2015/02/utah-court-says-woman-can-sue-herself.html) |
+| `com-066` | o funcionário de Cádiz que faltou seis anos sem ninguém notar | [Irish Times](https://www.irishtimes.com/news/world/europe/spanish-civil-servant-fined-for-missing-work-for-six-years-1.2532603) |
+| `com-068` | a viagem à Ásia forjada por Zilla van den Born (2014) | [ABC7](https://abc7ny.com/photoshop-zilla-van-den-born-amsterdam-dutch/304732/) |
+| `com-075` | o paradoxo da recuperação do serviço | [Wikipedia](https://en.wikipedia.org/wiki/Service_recovery_paradox) |
+| `com-082` | o prato caro que serve de âncora no cardápio | [ABC News](https://abcnews.go.com/blogs/lifestyle/2014/01/9-restaurant-menu-hidden-persuaders-to-avoid) |
+| `com-096` | as fotos diárias da mesma esquina no filme *Smoke* (1995) | [Wikipedia](https://en.wikipedia.org/wiki/Smoke_(film)) |
+| `pes-058` | o cego que reconhece o assassino pelo assobio em *M* (1931) | [Wikipedia](https://en.wikipedia.org/wiki/M_(1931_film)) |
+| `pes-086` | a radista que grita em russo no parto, em *Dezessete Momentos da Primavera* | [PopKult](https://popkult.org/?p=4403) |
+| `cre-005`, `cre-021` | o microconto de quem mora só e acha no celular uma foto sua dormindo | [BuzzFeed](https://www.buzzfeed.com/racj1325/20-two-sentence-horror-stories-b3h8223rs2) |
+| `cre-010` | o caso de South Shields: a avó tinha sido enterrada com o celular | [CIO](https://www.cio.com/article/250702/english-family-gets-texts-from-beyond-the-grave.html) |
+| `cre-024` | o fenômeno da voz eletrônica (EVP) | [Wikipedia](https://en.wikipedia.org/wiki/Electronic_voice_phenomenon) |
+| `cre-029` | a creepypasta *Ben Drowned* (2010): jogo usado com o save do antigo dono | [Wikipedia](https://en.wikipedia.org/wiki/Ben_Drowned) |
+| `cre-050` | os e-mails que saíram da conta de um morto (EUA, 2011) | [Irish Times](https://www.irishtimes.com/news/you-ve-got-mail-from-beyond-the-grave-1.483721) |
+| `cre-086` | o degrau mais alto em que todos tropeçavam no metrô de Nova York (2012) | [Laughing Squid](https://laughingsquid.com/people-tripping-on-a-flawed-new-york-city-subway-step/) |
+| `int-017` | carteiros dos EUA que estranharam a correspondência acumulada | [USPS](https://news.usps.com/2025/04/12/her-customer-was-on-the-floor-for-three-days/) |
+| `int-021` | a charada do quarto sem saída com mesa e espelho | [USC Folklore](https://folklore.usc.edu/escape-room-riddle/) — visto só no resultado da busca; a página não abriu |
+| `int-062` | o fenômeno da escada rolante parada | [Wikipedia](https://en.wikipedia.org/wiki/Broken_escalator_phenomenon) |
+| `int-070` | o efeito Rashomon | [Wikipedia](https://en.wikipedia.org/wiki/Rashomon_effect) |
+
+### Fontes que já estavam citadas
+
+| Carta | Conferência | Onde conferir |
+| --- | --- | --- |
+| `com-001` | confirmada: item 1.27 da lista de Jed Hartman | [kith.org](https://www.kith.org/jed/situation-puzzles/answers-to-jeds-list-of-situation-puzzles/) |
+| `com-005` | a anedota circula desde os anos 1920, sem prova de que aconteceu | [Association Chaplin](https://www.charliechaplin.com/en/articles/334) |
+| `com-015` | confirmada: "Silver Blaze" | [Wikipedia](https://en.wikipedia.org/wiki/The_Adventure_of_Silver_Blaze) |
+| `com-049` | confirmada pela própria empresa: US$ 1.000, mais de 3 mil downloads, uma pessoa escreveu | [PC Matic](https://www.pcmatic.com/blog/?p=56) |
+| `com-050` | a premissa já está em *The Pirates of Penzance* (1879) | [Wikipedia](https://en.wikipedia.org/wiki/The_Pirates_of_Penzance) |
+| `com-084` | confirmada: paradoxo de Abilene | [Wikipedia](https://en.wikipedia.org/wiki/Abilene_paradox) |
+| `pes-003` | confirmada como truque clássico do gênero | [The Invisible Event](https://theinvisibleevent.com/2017/07/04/259/) |
+| `pes-016` | ganhou nome: barbante e pinça em *The Canary Murder Case*, de S. S. Van Dine (1927) | [Standard Ebooks](https://standardebooks.org/ebooks/s-s-van-dine/the-canary-murder-case/text/single-page) |
+| `cre-008` | além da lenda, há caso real no Japão (2008) | [NBC News](https://www.nbcnews.com/news/amp/wbna24889337) |
+| `cre-014` | ganhou nome: *Killer in the Backseat* | [Wikipedia](https://en.wikipedia.org/wiki/Killer_in_the_backseat) |
+| `cre-015` | ganhou nome: *The Clown Statue* | [Snopes](https://www.snopes.com/horrors/madmen/statue.asp) |
+| `cre-016` | ganhou nome: *The Licked Hand* | [Wikipedia](https://en.wikipedia.org/wiki/The_Licked_Hand) |
+| `cre-022` | ganhou nome: relato médico de W. H. Wilmer (1921) | [IFLScience](https://www.iflscience.com/100yearold-haunted-house-mystery-solved-by-professor-and-ophthalmologist-59607) |
+| `cre-026` | confirmada: Tom Sawyer assiste ao próprio funeral | [Wikipedia](https://en.wikipedia.org/wiki/The_Adventures_of_Tom_Sawyer) |
+| `cre-089` | confirmada: Vic Tandy (1998) | [Wikipedia](https://en.wikipedia.org/wiki/Vic_Tandy) |
+| `cre-098` | confirmada: *gravity hill* | [Wikipedia](https://en.wikipedia.org/wiki/Gravity_hill) |
+
+Os 27 links da tabela de Da internet (02/10/2026) foram só testados: 26 abriram e o de `int-066`
+(spark.iop.org) recusou o acesso automático.
+
+### Buscadas uma a uma, sem premissa igual encontrada
+
+`com-009`, `com-024`, `com-030`, `com-037`, `com-043`, `com-063`, `com-065`, `com-073`, `com-078`,
+`com-085`, `com-092`, `pes-004`, `pes-036`, `pes-051`, `pes-053`, `pes-070`, `pes-083`, `pes-084`,
+`pes-089`, `pes-095`, `cre-023`, `cre-063`, `int-018`, `int-060`, `int-064`, `int-071`, `int-080`,
+`int-091`, `int-097`.
+
+`com-024`, `com-063`, `com-073` e `pes-051` têm casos reais parecidos, sem ser os mesmos. O de
+`pes-051` não foi citado na carta de propósito: envolve uma vítima criança. A reação da cal virgem com
+água, base de `pes-084`, foi confirmada num [incêndio real](https://shippai.org/fkd/en/cfen/CC1000056.html).
+
+### Limites
+
+- Busca na web não prova ineditismo. Quem quiser continuar parte das 281 cartas sem busca individual:
+  são as `ia` que não aparecem em nenhuma lista desta seção.
+- As cartas oficiais de *Black Stories* e *Histórias Sinistras* não foram comparadas: não há texto
+  público delas.
+- Boa parte das fontes é secundária (Wikipedia, imprensa). Elas provam que a premissa circula, não
+  autoria nem licença.
+- As afirmações factuais dentro das cartas `ia` não foram checadas. A de `pes-086` ("fenômeno
+  documentado", sobre a língua esquecida que volta sob estresse) é a que mais merece checagem.
 
 ## Apêndice — cartas alteradas na revisão de 27/09/2026
 

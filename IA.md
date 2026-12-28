@@ -19,9 +19,8 @@
   em 27/09/2026) e, desde 02/10/2026, com procedência em todas as cartas nenhuma declarada em domínio público
   e Casos reais conferidos contra fonte (detalhes em `AUDITORIA.md`).
 - Em andamento: nada neste repositório. As pendências vivem como tarefas próprias: partida
-  presencial, validação em aparelho físico, troca aos poucos das
-  charadas de lógica de Da internet (direitos da coleção decididos em 02/10/2026) e vocabulário
-  controlado dos avisos.
+  presencial e validação em aparelho físico. As charadas de lógica de Da internet foram trocadas em
+  28/12/2026 (18 cartas); falta publicar com `npm run deploy`.
 - Próximo passo sugerido: jogar uma partida presencial com a versão publicada e anotar ritmo,
   dificuldade e cartas que travaram.
 - Risco aberto: referência preenchida não é checagem factual nem prova de texto inédito — as 300
@@ -576,3 +575,24 @@ mudança. `python scripts/auditar_baralho.py`: aprovado, 0 referências vazias.
 **Não validado.** `npm test`, lint e build não foram rodados nesta sessão. 281 cartas `ia` não tiveram
 busca individual, e as cartas oficiais de *Black Stories* não foram comparadas. Falta publicar com
 `npm run deploy`.
+
+---
+
+## [2026-12-28] Charadas de lógica trocadas por enigmas de história
+
+**Contexto.** Em 27/09 o dono decidiu trocar as "~17 charadas de lógica e matemática" de Da internet, que
+não são histórias para reconstruir com sim ou não. A lista não tinha sido registrada.
+
+**Decisão.** Critério: sai a carta cuja frente é conta, física, jogo lógico ou pergunta de pegadinha, sem
+acontecimento a descobrir. Deu 17, mais a `int-047` (Dudeney, 1907). As 18 receberam textos originais
+escritos por IA, no mesmo id e com a mesma dificuldade. Lista, critério e semelhanças em `AUDITORIA.md`,
+seção "Charadas de lógica trocadas em Da internet — 28/12/2026".
+
+**Consequência.** Como os ids foram mantidos, quem já tinha jogado a carta antiga só vê a nova quando o
+ciclo do sorteio recomeçar.
+
+**Validação.** `scripts/aplicar_revisao.py`: 18 alteradas; segunda execução, 0 alteradas e 18 sem mudança.
+`python scripts/auditar_baralho.py`: aprovado, 500 cartas, nenhum par novo de premissas parecidas.
+
+**Não validado.** `npm test`, lint e build não foram rodados; nenhuma das 18 cartas foi jogada; as cartas
+oficiais de *Black Stories* não foram comparadas. Falta publicar com `npm run deploy`.

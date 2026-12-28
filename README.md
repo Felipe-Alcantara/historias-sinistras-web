@@ -37,7 +37,7 @@ dependências e avisa, em linguagem clara, o que estiver faltando.
 | **Cômicas** | 100 | Mortes bobas, coincidências ridículas e finais que arrancam riso nervoso. |
 | **Pesadas** | 100 | Crime, violência e desfechos duros. É o tom clássico do gênero. |
 | **Casos reais** | 100 | Cartas inspiradas em acidentes, casos policiais e episódios históricos, conferidas uma a uma contra fonte em 02/10/2026; hipótese aparece como hipótese. Ainda são cartas de jogo, não fonte histórica. |
-| **Da internet** | 100 | Enigmas de raciocínio lateral: 42 premissas clássicas que circulam em listas e fóruns (com o link de onde circulam na AUDITORIA.md) e 58 criadas pela IA no mesmo estilo. O texto de todas foi escrito para este projeto; nenhuma é declarada em domínio público. |
+| **Da internet** | 100 | Enigmas de raciocínio lateral: 25 premissas clássicas que circulam em listas e fóruns (com o link de onde circulam na AUDITORIA.md) e 75 criadas pela IA no mesmo estilo. O texto de todas foi escrito para este projeto; nenhuma é declarada em domínio público. |
 | **Creepypasta** | 100 | Terror de internet, com explicação concreta o bastante para o grupo chegar lá. |
 
 Por padrão o sorteio **mistura todas**. Marcar uma ou mais coleções na tela inicial restringe o

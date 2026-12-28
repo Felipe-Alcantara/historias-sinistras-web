@@ -13,7 +13,7 @@
 
 <!-- Exceção à regra append-only: esta seção é reescrita a cada mudança de estado. -->
 
-Última atualização: [2026-10-02]
+Última atualização: [2026-12-28]
 
 - Fase: jogo publicado e jogável; baralho de 500 cartas revisado carta a carta (179 corrigidas
   em 27/09/2026) e, desde 02/10/2026, com procedência em todas as cartas nenhuma declarada em domínio público
@@ -25,8 +25,9 @@
 - Próximo passo sugerido: jogar uma partida presencial com a versão publicada e anotar ritmo,
   dificuldade e cartas que travaram.
 - Risco aberto: referência preenchida não é checagem factual nem prova de texto inédito — as 300
-  cartas de Cômicas, Pesadas e Creepypasta foram escritas por IA e só foram conferidas por leitura
-  contra premissas conhecidas.
+  cartas de Cômicas, Pesadas e Creepypasta foram escritas por IA. Em 28/12/2026 as fontes citadas
+  foram conferidas na web e 61 cartas `ia` tiveram busca individual; as outras 281 só passaram por
+  leitura e comparação com listas públicas de enigmas.
 
 ---
 
@@ -551,3 +552,27 @@ aprovada.
 
 **Não validado.** O menu rodando num terminal de verdade (o `questionary` foi simulado) e o gerador
 contra a API real, que exige chave.
+
+---
+
+## [2026-12-28] Fontes e ineditismo das cartas escritas por IA
+
+**Contexto.** As entradas de 02/10 deixaram sem validar as fontes reconhecidas só na leitura e a
+busca, na web, por premissas de terceiros nas cartas `ia`.
+
+**O que foi medido.** As 345 cartas `ia` e as 13 `internet` de Cômicas, Pesadas e Creepypasta foram
+lidas e comparadas com listas públicas de enigmas. As 16 fontes já citadas existem. Das 61 cartas `ia`
+buscadas uma a uma, 10 repetiam premissa conhecida, 22 só lembram obra, conceito ou caso e 29 não
+tiveram correspondência. Nenhuma cópia de texto foi encontrada.
+
+**Decisão.** Vale a regra de 02/10: premissa conhecida vira `internet` e nomeia a fonte; semelhança
+fica `ia` com "lembra ...". Mudou só o campo `origem` de 37 cartas (10 + 22 + 5 fontes genéricas que
+ganharam nome). A `int-047`, dada como não encontrada em 02/10, é de Dudeney (1907). Tabelas e links em
+`AUDITORIA.md`, seção "Fontes e ineditismo das cartas escritas por IA — 28/12/2026".
+
+**Validação.** `scripts/aplicar_revisao.py`: 37 alteradas; segunda execução, 0 alteradas e 37 sem
+mudança. `python scripts/auditar_baralho.py`: aprovado, 0 referências vazias.
+
+**Não validado.** `npm test`, lint e build não foram rodados nesta sessão. 281 cartas `ia` não tiveram
+busca individual, e as cartas oficiais de *Black Stories* não foram comparadas. Falta publicar com
+`npm run deploy`.

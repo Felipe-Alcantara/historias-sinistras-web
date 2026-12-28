@@ -662,6 +662,80 @@ Os 27 links da tabela de Da internet (02/10/2026) foram só testados: 26 abriram
 - As afirmações factuais dentro das cartas `ia` não foram checadas. A de `pes-086` ("fenômeno
   documentado", sobre a língua esquecida que volta sob estresse) é a que mais merece checagem.
 
+## Charadas de lógica trocadas em Da internet — 28/12/2026
+
+Escopo: a troca decidida pelo dono em 27/09/2026 ("Decisões do dono do projeto"). Aquele registro falava
+em "~17 charadas de lógica e matemática" e só nomeava três, então a lista foi refeita aqui.
+
+### Critério
+
+Saiu a carta cuja frente é um problema a calcular ou deduzir (conta, física, jogo lógico) ou uma pergunta
+de pegadinha, sem um acontecimento que o grupo possa reconstruir com sim ou não. A leitura das 100 cartas
+deu 17, o mesmo número do registro, mais a `int-047` (corda dividida), identificada em 28/12/2026 como
+quebra-cabeça de Dudeney (1907). Total: **18 cartas**.
+
+Ficaram, por terem alguma cena a descobrir, mesmo sendo curtas: `int-027`, `int-035`, `int-053`,
+`int-054`, `int-055`, `int-057`, `int-076`, `int-082`, `int-084`, `int-085`, `int-090` e `int-099`. São as
+próximas candidatas se a partida presencial mostrar que travam ou acabam na primeira pergunta.
+
+### Cartas trocadas
+
+| Carta | Saiu | Entrou | Dificuldade |
+| --- | --- | --- | --- |
+| `int-019` | O barco e a escada | Nenhuma palma | facil |
+| `int-023` | O açougueiro | O taxista não pergunta o caminho | facil |
+| `int-032` | Quatro paredes ao sul | Morreu sem ninguém notar | media |
+| `int-033` | O barbeiro da vila | Um terno para o irmão | media |
+| `int-038` | Só um sobreviveu | Só pombos e uma estátua | facil |
+| `int-043` | Dois guardas e duas portas | Riscos a lápis | dificil |
+| `int-047` | A corda curta demais | Favor comparecer ao terceiro andar | media |
+| `int-048` | Três interruptores | Cartas para a mulher do vizinho | media |
+| `int-050` | Nove moedas | Um minuto fora do ponto | media |
+| `int-058` | Ele mediu a sombra | O último maço | facil |
+| `int-059` | O bolo dividido em oito | Felicidades, Renata | facil |
+| `int-063` | O relógio do avô | A casa laranja | media |
+| `int-066` | Um copo cheio até a borda | Trinta anos de multa | media |
+| `int-072` | Cinco piratas e cem moedas | Primeira consulta | dificil |
+| `int-074` | O chapéu que ele não vê | Sete horizontal | dificil |
+| `int-075` | A conta que sempre fecha | Botas do lado de fora | media |
+| `int-077` | Duas cordas e uma hora | A música sem final | dificil |
+| `int-095` | O peso que não muda | Tradução livre | media |
+
+Os textos são originais, escritos por IA (Claude Opus 5.6), com `tipo: ia`. Ids e distribuição de
+dificuldade (41 fáceis, 44 médias, 15 difíceis) não mudaram. A coleção passou de 43 `internet` e 57 `ia`
+para **25 `internet` e 75 `ia`**. As linhas dessas cartas nas tabelas de 02/10/2026 valem para o texto
+antigo.
+
+### Repetição e premissas conhecidas
+
+- **Dentro do baralho:** leitura das situações das 500 cartas e busca por palavras-chave. Duas ideias foram
+  descartadas por repetirem `com-018` (ladrão que não leva nada) e `pes-065` (quadro trocado).
+  `scripts/premissas.py`: nenhum par novo acima de 0,25.
+- **Na web:** uma busca por premissa e procura por palavras-chave na lista de Jed Hartman. Nenhum enigma
+  igual apareceu. Quatro lembram algo conhecido, e a carta diz isso:
+
+| Carta | Lembra | Onde conferir |
+| --- | --- | --- |
+| `int-047` | o código "Inspector Sands", usado no transporte público britânico | [Wikipedia](https://en.wikipedia.org/wiki/Inspector_Sands) |
+| `int-063` | a casa pintada de roxo para a esposa, em Tulsa (outro motivo, vizinhos que reclamam e mudam de ideia) | [KJRH](https://www.kjrh.com/news/local-news/man-paints-house-purple-to-make-wife-smile) |
+| `int-066` | *Better Late Than Never*, de Jenn McKinlay: livro atrasado que reabre um crime | [Penguin Random House](https://www.penguinrandomhouse.com/books/541775/better-late-than-never-by-jenn-mckinlay) |
+| `int-074` | *Death and Letters*, de Elizabeth Daly: pedido de ajuda em palavras cruzadas | [Open Road](https://openroadmedia.com/ebook/death-and-letters/9781631940736) — visto só no resultado da busca |
+
+- `int-072` (dentes que desmentem uma morte) e `int-095` (intérprete que suaviza a frase) usam recursos
+  comuns da ficção policial, sem uma obra específica encontrada com a mesma história.
+- **Fatos usados:** aplauso com as mãos no ar ([Lifeprint](https://www.lifeprint.com/asl101/topics/deaf-applause.htm)),
+  roupa de enterro aberta nas costas ([LoveToKnow](https://www.lovetoknow.com/life/grief-loss/choosing-funeral-clothes-deceased);
+  é prática comum, não regra) e olfato que melhora ao parar de fumar
+  ([Livestrong](https://www.livestrong.com/article/220684-smoking-sense-of-smell/)). Os três foram vistos só no
+  resultado da busca.
+
+### Limites
+
+- "Nenhum enigma igual apareceu" não é prova de ineditismo, e as cartas oficiais de *Black Stories* não
+  foram comparadas.
+- Ninguém jogou as 18 cartas: a dificuldade é estimativa de quem escreveu.
+- `npm test`, lint e build não foram rodados nesta sessão.
+
 ## Apêndice — cartas alteradas na revisão de 27/09/2026
 
 Gerado a partir dos arquivos de revisão aplicados com `scripts/aplicar_revisao.py`. Formato: id, campos alterados e motivo. Os ids foram preservados.

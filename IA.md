@@ -13,14 +13,16 @@
 
 <!-- Exceção à regra append-only: esta seção é reescrita a cada mudança de estado. -->
 
-Última atualização: [2026-12-28]
+Última atualização: [2026-12-29]
 
 - Fase: jogo publicado e jogável; baralho de 500 cartas revisado carta a carta (179 corrigidas
   em 27/09/2026) e, desde 02/10/2026, com procedência em todas as cartas nenhuma declarada em domínio público
   e Casos reais conferidos contra fonte (detalhes em `AUDITORIA.md`).
 - Em andamento: nada neste repositório. As pendências vivem como tarefas próprias: partida
   presencial e validação em aparelho físico. As charadas de lógica de Da internet foram trocadas em
-  28/12/2026 (18 cartas); falta publicar com `npm run deploy`.
+  28/12/2026 (18 cartas) e já estão no site publicado.
+- Gate: GitHub Actions roda lint, testes, build, `ruff` e auditoria a cada push e PR para a `main`
+  (`.github/workflows/qualidade.yml`). O deploy é manual.
 - Próximo passo sugerido: jogar uma partida presencial com a versão publicada e anotar ritmo,
   dificuldade e cartas que travaram.
 - Risco aberto: referência preenchida não é checagem factual nem prova de texto inédito — as 300

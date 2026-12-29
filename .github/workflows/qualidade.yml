@@ -36,4 +36,5 @@ jobs:
       - run: pip install -r requirements-dev.txt
       # O start_app.py instala pacotes ao ser importado: aqui ele só é lido pelo ruff.
       - run: ruff check scripts start_app.py
+      - run: python -m pytest scripts
       - run: python scripts/auditar_baralho.py

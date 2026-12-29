@@ -598,3 +598,22 @@ ciclo do sorteio recomeçar.
 
 **Não validado.** `npm test`, lint e build não foram rodados; nenhuma das 18 cartas foi jogada; as cartas
 oficiais de *Black Stories* não foram comparadas. Falta publicar com `npm run deploy`.
+
+---
+
+## [2026-12-29] Gate de qualidade no GitHub Actions
+
+**Contexto.** O `ruff` ficou vermelho na `main` por semanas sem ninguém ver: nada rodava sozinho. E 7 dos
+10 casos de `App.test.tsx` falhavam, porque o `localStorage` do ambiente de teste passou a ser real e o
+progresso salvo por um caso vazava para o seguinte. Isso substitui a decisão de 10/08 de não limpar nada
+entre os casos, que valia para o armazenamento incompleto daquela época.
+
+**Decisão.** `.github/workflows/qualidade.yml` roda dois jobs em `push` e `pull_request` para a `main`:
+`site` (lint, testes, build) e `scripts` (`ruff`, auditoria do baralho). `ruff` com versão fixa em
+`requirements-dev.txt`, para uma versão nova não reprovar a `main` sozinha. O deploy continua manual.
+`App.test.tsx` limpa o armazenamento antes de cada caso.
+
+**Validação.** No Actions: sem a limpeza, 7 testes falhando; com ela, os dois jobs verdes (PR #3). Um
+import morto plantado numa branch descartável deixou o job `scripts` vermelho (PR #4, fechado sem merge).
+
+**Não validado.** Os testes não foram rodados com Node 26, em que o `localStorage` global muda de novo.

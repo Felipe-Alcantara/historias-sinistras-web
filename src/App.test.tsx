@@ -144,4 +144,17 @@ describe('fluxo principal', () => {
     expect(cabecalho).toBeInTheDocument()
     expect(within(screen.getByRole('heading', { level: 1 })).getByText('Biblioteca')).toBeInTheDocument()
   })
+
+  it('importar um pacote mostra qual aviso de conteúdo foi ignorado', () => {
+    render(<App />)
+    fireEvent.click(screen.getByRole('button', { name: /Biblioteca/i }))
+    fireEvent.click(screen.getByRole('button', { name: /Importar/i }))
+
+    const painel = within(screen.getByRole('dialog'))
+    const pacote = [{ titulo: 'Minha', situacao: 'Frente.', solucao: 'Verso.', avisosConteudo: ['sangue'] }]
+    fireEvent.change(painel.getByRole('textbox'), { target: { value: JSON.stringify(pacote) } })
+    fireEvent.click(painel.getByRole('button', { name: 'Importar' }))
+
+    expect(painel.getByText(/1 história\(s\) adicionada\(s\).*fora da lista foram ignorados: sangue\./)).toBeInTheDocument()
+  })
 })

@@ -42,6 +42,8 @@ export interface ResultadoImportacao {
   repetidas: number
   /** Motivos das historias que o pacote trazia mas nao puderam ser lidas. */
   descartadas: string[]
+  /** Avisos de conteudo do pacote que nao sao da lista fechada e foram ignorados. */
+  avisosDescartados: string[]
 }
 
 /**
@@ -83,6 +85,7 @@ export function importarPacote(texto: string, estadoAtual: EstadoSalvo = estadoI
     adicionadas: novas.length,
     repetidas,
     descartadas: lote.valor.descartadas,
+    avisosDescartados: lote.valor.avisosDescartados,
   })
 }
 

@@ -14,6 +14,7 @@ import { EditorDeHistoria } from './EditorDeHistoria'
 import { ROTULO_COLECAO, ROTULO_DIFICULDADE, type Historia } from '../dominio/tipos'
 import { exportarPacote, importarPacote, nomeDoArquivo } from '../armazenamento/portabilidade'
 import type { EstadoSalvo } from '../armazenamento/persistencia'
+import { descreverAvisosDescartados } from '../dominio/validacao'
 
 export function TelaBiblioteca({
   baralhoBase,
@@ -75,6 +76,8 @@ export function TelaBiblioteca({
     if (resultado.valor.repetidas > 0) partes.push(`${resultado.valor.repetidas} já existiam.`)
     if (resultado.valor.descartadas.length > 0)
       partes.push(`${resultado.valor.descartadas.length} incompleta(s) foram ignoradas.`)
+    if (resultado.valor.avisosDescartados.length > 0)
+      partes.push(descreverAvisosDescartados(resultado.valor.avisosDescartados))
     setMensagemImport({ tom: 'brasa', texto: partes.join(' ') })
     setTextoImport('')
   }

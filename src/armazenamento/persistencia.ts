@@ -13,7 +13,7 @@
  *   a interface avisar, em vez de fingir que salvou.
  */
 
-import { semDuplicatas, validarLote } from '../dominio/validacao'
+import { descreverAvisosDescartados, semDuplicatas, validarLote } from '../dominio/validacao'
 import {
   COLECOES,
   DIFICULDADES,
@@ -125,6 +125,9 @@ function normalizarEstado(bruto: Record<string, unknown>): { estado: EstadoSalvo
   const personalizadas = lote.ok ? semDuplicatas(lote.valor.historias) : []
   if (lote.ok && lote.valor.descartadas.length > 0) {
     observacoes.push(`${lote.valor.descartadas.length} historia(s) salva(s) estavam incompletas e foram ignoradas.`)
+  }
+  if (lote.ok && lote.valor.avisosDescartados.length > 0) {
+    observacoes.push(descreverAvisosDescartados(lote.valor.avisosDescartados))
   }
   if (!lote.ok) {
     observacoes.push('A lista de historias salvas estava em formato invalido.')

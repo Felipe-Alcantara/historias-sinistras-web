@@ -81,4 +81,19 @@ describe('portabilidade', () => {
       expect(resultado.valor.descartadas[0]).toContain('solucao')
     }
   })
+
+  it('devolve uma vez cada aviso fora da lista, sem contar rotulo antigo convertido', () => {
+    const cru = JSON.stringify([
+      { titulo: 'Uma', situacao: 'Frente.', solucao: 'Verso.', avisosConteudo: ['sangue', 'luto'] },
+      { titulo: 'Outra', situacao: 'Frente.', solucao: 'Verso.', avisosConteudo: ['sangue', 'mortes em massa'] },
+    ])
+
+    const resultado = importarPacote(cru)
+
+    expect(resultado.ok).toBe(true)
+    if (resultado.ok) {
+      expect(resultado.valor.adicionadas).toBe(2)
+      expect(resultado.valor.avisosDescartados).toEqual(['sangue'])
+    }
+  })
 })

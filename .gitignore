@@ -23,6 +23,7 @@ Thumbs.db
 
 # saida de ferramentas
 coverage/
+.pytest_cache/
 *.log
 npm-debug.log*
 

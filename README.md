@@ -206,7 +206,7 @@ src/
 ├── componentes/     peças visuais reutilizáveis
 ├── telas/           início, rodada e biblioteca
 └── ganchos/         ponte entre React e as camadas acima
-scripts/             linha de comando: gerador, mesclador, revisão por id, auditoria
+scripts/             linha de comando: gerador, mesclador, revisão por id, auditoria e testes
 start_app.py         menu de entrada do projeto
 ```
 
@@ -230,6 +230,7 @@ npm run build    # TypeScript estrito + build de produção
 
 pip install -r requirements-dev.txt    # só na primeira vez
 ruff check scripts start_app.py        # lint do Python
+python -m pytest scripts               # testes dos scripts, sem tocar em src/dados
 python scripts/auditar_baralho.py      # estrutura do baralho e premissas repetidas
 ```
 

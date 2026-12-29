@@ -617,3 +617,20 @@ entre os casos, que valia para o armazenamento incompleto daquela época.
 import morto plantado numa branch descartável deixou o job `scripts` vermelho (PR #4, fechado sem merge).
 
 **Não validado.** Os testes não foram rodados com Node 26, em que o `localStorage` global muda de novo.
+
+---
+
+## [2026-12-29] Suíte pytest dos scripts do baralho
+
+**Contexto.** Os scripts gravam direto nos JSONs que o app carrega e não tinham teste: em 26/10 a lógica
+dos avisos foi conferida por um script descartável.
+
+**Decisão.** `scripts/test_baralho.py`, com `pytest` em `requirements-dev.txt` ao lado do `ruff`. Mora na
+própria pasta `scripts/` porque assim o `pytest` acha `comum.py` e os outros sem configuração. Uma fixture
+automática troca `comum.PASTA_DADOS` por uma pasta temporária em todos os testes. A CI roda a suíte.
+
+**Validação.** 5 testes passando. Seis alterações plantadas em cópias dos scripts (mesclador gravando
+`colecao`, mesclador e revisão aceitando aviso solto, comparação ignorando maiúsculas, gerador devolvendo
+`colecao`, prompt sem a lista) derrubaram, cada uma, o teste correspondente. `src/dados` ficou intacta.
+
+**Não coberto.** `gerar_historias.gerar`, que chama a API, e o menu `start_app.py`.

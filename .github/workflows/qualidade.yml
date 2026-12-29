@@ -1,0 +1,39 @@
+name: Qualidade
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  site:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm run lint
+      - run: npm run test
+      - run: npm run build
+
+  scripts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          # A versão mínima que o README promete.
+          python-version: '3.10'
+      - run: pip install -r requirements-dev.txt
+      # O start_app.py instala pacotes ao ser importado: aqui ele só é lido pelo ruff.
+      - run: ruff check scripts start_app.py
+      - run: python scripts/auditar_baralho.py

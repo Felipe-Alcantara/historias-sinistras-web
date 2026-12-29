@@ -69,6 +69,32 @@ describe('persistencia', () => {
     expect(lerResgate(deposito)).toBe(cru)
   })
 
+  it('diz qual aviso de conteudo fora da lista foi ignorado e preserva o original', () => {
+    const cru = JSON.stringify({
+      versao: 1,
+      personalizadas: [{ ...criarHistoria(), avisosConteudo: ['sangue', 'luto'] }],
+    })
+    const deposito = depositoEmMemoria({ [CHAVE_ESTADO]: cru })
+
+    const { estado, aviso } = carregar(deposito)
+
+    expect(estado.personalizadas[0]?.avisosConteudo).toEqual(['luto'])
+    expect(aviso).toContain('1 aviso(s) de conteúdo fora da lista foram ignorados: sangue.')
+    expect(lerResgate(deposito)).toBe(cru)
+  })
+
+  it('nao incomoda a pessoa quando o rotulo antigo foi so convertido', () => {
+    const cru = JSON.stringify({
+      versao: 1,
+      personalizadas: [{ ...criarHistoria(), avisosConteudo: ['tentativa de homicídio'] }],
+    })
+
+    const { estado, aviso } = carregar(depositoEmMemoria({ [CHAVE_ESTADO]: cru }))
+
+    expect(estado.personalizadas[0]?.avisosConteudo).toEqual(['homicídio'])
+    expect(aviso).toBeNull()
+  })
+
   it('nao lanca excecao quando o navegador bloqueia a leitura', () => {
     const bloqueado: Deposito = {
       getItem: () => {

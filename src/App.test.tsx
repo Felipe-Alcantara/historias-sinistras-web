@@ -6,7 +6,7 @@
  * aparece depois da confirmação.
  */
 
-import { describe, expect, it } from 'vitest'
+import { beforeEach, describe, expect, it } from 'vitest'
 import { fireEvent, render, screen, within } from '@testing-library/react'
 import App from './App'
 import { BARALHO_BASE } from './dados/baralhoBase'
@@ -26,14 +26,12 @@ function historiaNaTela() {
 }
 
 /*
- * Nada é limpo entre os casos de propósito. Neste ambiente de teste o
- * `localStorage` global é um objeto incompleto, sem `removeItem` nem `clear` —
- * exatamente o tipo de navegador hostil que a persistência precisa tolerar.
- * `depositoDoNavegador()` detecta isso e cai para um depósito em memória novo a
- * cada montagem, o que já isola os casos. Se algum dia estes testes começarem a
- * vazar estado entre si, é sinal de que o ambiente passou a ter armazenamento
- * real e um `beforeEach` de limpeza será necessário.
+ * Conforme a versão do Node, o `localStorage` do teste é real (e o progresso de
+ * um caso vazaria para o seguinte) ou incompleto, sem `clear`. No segundo caso
+ * `depositoDoNavegador()` já usa um depósito em memória novo a cada montagem.
  */
+beforeEach(() => window.localStorage.clear?.())
+
 describe('fluxo principal', () => {
   it('abre na tela inicial mostrando o tamanho do baralho', () => {
     render(<App />)

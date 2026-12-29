@@ -217,16 +217,24 @@ exige tocar em nada de `dominio/`.
 
 ## Qualidade
 
-O gate do projeto são três comandos, todos disponíveis em **Ferramentas** no menu:
+[![Qualidade](https://github.com/Felipe-Alcantara/historias-sinistras-web/actions/workflows/qualidade.yml/badge.svg?branch=main)](https://github.com/Felipe-Alcantara/historias-sinistras-web/actions/workflows/qualidade.yml)
+
+O gate do projeto roda sozinho no GitHub Actions a cada push e pull request para a `main`
+(`.github/workflows/qualidade.yml`). A publicação do site continua manual. Para rodar na sua
+máquina:
 
 ```bash
 npm run lint     # ESLint, com `any` proibido
 npm run test     # Vitest
 npm run build    # TypeScript estrito + build de produção
+
+pip install -r requirements-dev.txt    # só na primeira vez
+ruff check scripts start_app.py        # lint do Python
+python scripts/auditar_baralho.py      # estrutura do baralho e premissas repetidas
 ```
 
-Para o conteúdo, `python scripts/auditar_baralho.py` (também em **Ferramentas**) confere a
-estrutura do baralho e falha se duas cartas contarem praticamente a mesma história.
+Os três primeiros e a auditoria também estão em **Ferramentas** no menu. A auditoria exige 100
+cartas por coleção e falha se duas contarem praticamente a mesma história.
 
 Os testes cobrem a regra que este projeto trata como crítica: **dado salvo não se perde**.
 Conteúdo ilegível é preservado numa chave de resgate antes de qualquer sobrescrita, gravação que

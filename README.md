@@ -92,8 +92,8 @@ histórias:
 Campos que faltarem ganham um padrão seguro; cartas sem título, situação ou solução são
 recusadas com o motivo. Em `avisosConteudo` só valem os avisos da lista fechada: um rótulo antigo
 conhecido (como `tentativa de homicídio`) é convertido no aviso que o cobre, e o que não for da
-lista é descartado sem recusar a carta. No editor, os avisos são escolhidos entre os da lista.
-Importar **soma** ao que já existe: nada é substituído.
+lista é descartado sem recusar a carta, e o app diz qual foi. No editor, os avisos são escolhidos
+entre os da lista. Importar **soma** ao que já existe: nada é substituído.
 
 ---
 
@@ -185,8 +185,9 @@ no prompt. A coleção da carta vem do arquivo em que ela mora, então nenhum sc
 
 No app, a validação aceita só avisos da lista: ao carregar histórias salvas ou importar um
 pacote, rótulos antigos conhecidos viram o aviso que os cobre e qualquer outro texto é
-descartado. Quem precisar de um aviso novo o acrescenta nas duas listas, na tabela acima e na
-tabela `SINONIMOS_DE_AVISO` de `validacao.ts` (o compilador cobra a entrada).
+descartado, com um recado na tela dizendo qual. Quem precisar de um aviso novo o acrescenta nas
+duas listas, na tabela acima e na tabela `SINONIMOS_DE_AVISO` de `validacao.ts` (o compilador cobra
+a entrada).
 
 ---
 

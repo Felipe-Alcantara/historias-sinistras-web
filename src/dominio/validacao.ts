@@ -123,6 +123,16 @@ function normalizarAvisos(valor: unknown): AvisoDeConteudo[] {
   return [...new Set(avisos)].slice(0, LIMITES.avisosPorHistoria)
 }
 
+/** O que `normalizarAvisos` descarta. Rotulo antigo convertido nao entra. */
+function avisosForaDaLista(valor: unknown): string[] {
+  return listaDeTextos(valor).filter((texto) => !AVISO_POR_TEXTO.has(semAcentos(texto)))
+}
+
+/** Recado unico para carregar e importar: a pessoa precisa saber qual aviso saiu. */
+export function descreverAvisosDescartados(avisos: readonly string[]): string {
+  return `${avisos.length} aviso(s) de conteúdo fora da lista foram ignorados: ${avisos.join(', ')}.`
+}
+
 function normalizarFatosChave(valor: unknown, erros: string[], onde: string): FatoChave[] {
   if (valor === undefined || valor === null) return []
   if (!Array.isArray(valor)) {
@@ -217,6 +227,8 @@ export interface ResultadoLote {
    * responda "quantas historias se perderam" sem exagerar o numero.
    */
   descartadas: string[]
+  /** Avisos de conteudo fora da lista fechada, sem repetir. As cartas deles entraram. */
+  avisosDescartados: string[]
 }
 
 /**
@@ -234,17 +246,19 @@ export function validarLote(valor: unknown, onde = 'pacote'): Resultado<Resultad
 
   const historias: Historia[] = []
   const descartadas: string[] = []
+  const avisosDescartados = new Set<string>()
 
   valor.forEach((item, indice) => {
     const resultado = validarHistoria(item, `${onde}[${indice}]`)
     if (resultado.ok) {
       historias.push(resultado.valor)
+      for (const aviso of avisosForaDaLista(item.avisosConteudo)) avisosDescartados.add(aviso)
     } else {
       descartadas.push(resultado.erros.join(' '))
     }
   })
 
-  return sucesso({ historias, descartadas })
+  return sucesso({ historias, descartadas, avisosDescartados: [...avisosDescartados] })
 }
 
 /** Remove historias com o mesmo id, mantendo a primeira ocorrencia. */

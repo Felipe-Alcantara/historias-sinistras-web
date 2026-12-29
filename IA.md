@@ -20,7 +20,8 @@
   e Casos reais conferidos contra fonte (detalhes em `AUDITORIA.md`).
 - Em andamento: nada neste repositório. As pendências vivem como tarefas próprias: partida
   presencial e validação em aparelho físico. As charadas de lógica de Da internet foram trocadas em
-  28/12/2026 (18 cartas) e já estão no site publicado.
+  28/12/2026 (18 cartas) e já estão no site publicado. Falta publicar, com `npm run deploy`, o recado de
+  aviso de conteúdo descartado (29/12/2026).
 - Gate: GitHub Actions roda lint, testes, build, `ruff` e auditoria a cada push e PR para a `main`
   (`.github/workflows/qualidade.yml`). O deploy é manual.
 - Próximo passo sugerido: jogar uma partida presencial com a versão publicada e anotar ritmo,
@@ -634,3 +635,23 @@ automática troca `comum.PASTA_DADOS` por uma pasta temporária em todos os test
 `colecao`, prompt sem a lista) derrubaram, cada uma, o teste correspondente. `src/dados` ficou intacta.
 
 **Não coberto.** `gerar_historias.gerar`, que chama a API, e o menu `start_app.py`.
+
+---
+
+## [2026-12-29] Recado quando um aviso de conteúdo é descartado
+
+**Contexto.** A lista fechada de 26/10 vale também no app, e a consequência aceita foi descartar texto
+livre "sem aviso na tela". Quem tinha escrito um aviso próprio não sabia que a carta passara a abrir sem ele.
+
+**Alternativas.** A) recado na tela pelos canais que já existem; B) guardar o texto num campo à parte, o
+que traz de volta o vocabulário solto; C) manter como estava.
+
+**Decisão.** A, a recomendada na tarefa. A lista continua fechada. `validarLote` devolve
+`avisosDescartados`, sem repetir; o carregamento soma o recado às observações (e por isso a cópia de
+resgate guarda o original) e a importação o mostra no resultado. Rótulo antigo convertido não aparece.
+
+**Validação.** No Actions: os três testes novos do recado falharam antes da mudança e passaram depois,
+com lint e build verdes (PR #6).
+
+**Não validado.** A tela não foi aberta num navegador. Carta com mais de 8 avisos válidos continua perdendo
+os excedentes sem recado. Falta publicar com `npm run deploy`.
